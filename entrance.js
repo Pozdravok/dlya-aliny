@@ -4,7 +4,7 @@
  const gate=document.querySelector('#entrance'),content=document.querySelector('#greeting-content');
  const input=document.querySelector('#entrance-answer'),error=document.querySelector('#entrance-error');
  const normalize=s=>s.normalize('NFKC').toLocaleLowerCase('ru').replace(/ё/g,'е').replace(/[.,!?]+$/g,'').trim().replace(/\s+/g,' ');
- const unlock=()=>{content.inert=false;content.removeAttribute('aria-hidden');document.body.classList.remove('entrance-locked');gate.classList.add('leaving');setTimeout(()=>{gate.hidden=true;document.querySelector('#open-letter').focus({preventScroll:true})},650)};
+ const unlock=()=>{content.inert=false;content.removeAttribute('aria-hidden');document.body.classList.remove('entrance-locked');gate.classList.add('leaving');setTimeout(()=>{gate.hidden=true;document.querySelector('[data-desk-tab=letter]').focus({preventScroll:true})},650)};
  try{if(sessionStorage.getItem('greeting-demo-open')==='yes')unlock()}catch{}
  document.querySelector('#entrance-form').addEventListener('submit',e=>{
   e.preventDefault();
