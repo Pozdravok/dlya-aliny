@@ -6,3 +6,8 @@ prepare_real.py
 qa_real.py
 
 use_fairytale.py
+promotion/
+
+revise_v3.py
+music_v3.py
+capture_final.py
